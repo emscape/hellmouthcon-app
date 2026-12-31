@@ -66,14 +66,14 @@ export default function MySchedulePage() {
         <div className="space-y-10">
           {saturday.length > 0 && (
             <DaySection
-              label="Saturday, June 13"
+              label="Saturday, June 14, 2025"
               events={saturday}
               onRemove={toggleSaved}
             />
           )}
           {sunday.length > 0 && (
             <DaySection
-              label="Sunday, June 14"
+              label="Sunday, June 15, 2025"
               events={sunday}
               onRemove={toggleSaved}
             />

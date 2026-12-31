@@ -6,9 +6,9 @@ export default function SiteFooter() {
       <div className="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm text-[var(--color-hellmouth-200)]">
         <div>
           <p className="font-display text-[var(--color-crimson-400)] tracking-widest uppercase mb-2">
-            HellmouthCon 2026
+            HellmouthCon 2027
           </p>
-          <p>June 13–14, 2026</p>
+          <p>June 12–13, 2027</p>
           <p>Torrance High School</p>
           <p>2200 W Carson St, Torrance CA</p>
         </div>
@@ -58,7 +58,7 @@ export default function SiteFooter() {
             </li>
             <li>
               <a
-                href="https://www.eventeny.com/events/2026-hellmouthcon-on-the-hellmouth-buffy-celebration-at-sunnydale-high-20508/"
+                href="https://www.eventeny.com/events/2027-hellmouthcon-on-the-hellmouth-buffy-celebration-at-sunnydale-high-33404/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-[var(--color-crimson-300)] transition-colors"

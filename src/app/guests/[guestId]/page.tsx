@@ -19,7 +19,7 @@ export async function generateMetadata({
   const { guestId } = await params;
   const guest = guests.find(g => g.id === guestId);
   return {
-    title: guest ? `${guest.name} — HellmouthCon 2026` : 'Guest — HellmouthCon 2026',
+    title: guest ? `${guest.name} — HellmouthCon 2027` : 'Guest — HellmouthCon 2027',
   };
 }
 

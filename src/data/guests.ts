@@ -1,6 +1,6 @@
 import type { Guest } from '@/types';
 
-// Placeholder guests — replace with confirmed 2026 guests when announced
+// Placeholder guests — replace with confirmed 2027 guests when announced
 export const guests: Guest[] = [
   {
     id: 'guest-tba-1',

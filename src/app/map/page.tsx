@@ -3,8 +3,8 @@ import MapTabs from '@/components/map/MapTabs';
 import { rooms } from '@/data/rooms';
 
 export const metadata: Metadata = {
-  title: 'Venue Map — HellmouthCon 2026',
-  description: 'Navigate Torrance High School (Sunnydale High) during HellmouthCon 2026.',
+  title: 'Venue Map — HellmouthCon 2027',
+  description: 'Navigate Torrance High School (Sunnydale High) during HellmouthCon 2027.',
 };
 
 export default function MapPage() {

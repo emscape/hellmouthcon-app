@@ -19,7 +19,7 @@ export async function generateMetadata({
   const { eventId } = await params;
   const event = events.find(e => e.id === eventId);
   return {
-    title: event ? `${event.title} — HellmouthCon 2026` : 'Event — HellmouthCon 2026',
+    title: event ? `${event.title} — HellmouthCon 2025` : 'Event — HellmouthCon 2025',
   };
 }
 
@@ -37,7 +37,7 @@ export default async function EventDetailPage({
     .map(id => allGuests.find(g => g.id === id))
     .filter(Boolean);
 
-  const dayLabel = event.day === 'saturday' ? 'Saturday, June 13' : 'Sunday, June 14';
+  const dayLabel = event.day === 'saturday' ? 'Saturday, June 14, 2025' : 'Sunday, June 15, 2025';
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-10">
