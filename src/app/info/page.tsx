@@ -9,8 +9,8 @@ export const metadata: Metadata = {
 const tickets = [
   { type: 'VIP Weekend Pass', price: '$295', available: false, note: 'Sold Out · limited to 85' },
   { type: 'General Admission — Early Bird', price: '$140', available: false, note: 'Ended Oct 31, 2026' },
-  { type: 'General Admission — Holiday', price: '$150', available: true, note: 'Nov 1, 2026 – Jan 1, 2027' },
-  { type: 'General Admission — Pre-Con', price: '$170', available: true, note: 'Jan 2 – Jun 11, 2027' },
+  { type: "General Admission — Gurnenthar's Ascendance Special", price: '$150', available: true, note: 'Nov 1, 2026 – Feb 1, 2027' },
+  { type: 'General Admission — Pre-Con', price: '$170', available: true, note: 'Feb 2 – Jun 11, 2027' },
   { type: 'General Admission — At the Door', price: '$200', available: true, note: 'Event weekend, if available' },
   { type: 'Military Appreciation', price: '$70', available: true, note: 'Limited · advance verification required' },
   { type: 'Youth (11–17)', price: '$30', available: true },
