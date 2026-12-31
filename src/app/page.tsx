@@ -41,9 +41,12 @@ export default function HomePage() {
           <p className="text-[var(--color-crimson-400)] text-sm tracking-[0.3em] uppercase mb-4 font-display">
             Fandom Charities Presents
           </p>
-          <h1 className="font-display text-[2.25rem] sm:text-5xl md:text-7xl font-bold text-[var(--color-hellmouth-50)] mb-4 leading-tight">
-            HellmouthCon
-            <span className="block text-[var(--color-crimson-500)]">2027</span>
+          <h1 className="mb-6">
+            <img
+              src="/2027-hellmouth-image.png"
+              alt="HellmouthCon, June 12–13, 2027: illustrated Sunnydale High graduates in maroon caps and gowns"
+              className="mx-auto w-full max-w-[300px] h-auto rounded-lg"
+            />
           </h1>
           <p className="text-[var(--color-hellmouth-200)] text-lg mb-2">
             A Buffy the Vampire Slayer Fan Convention
