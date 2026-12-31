@@ -41,22 +41,25 @@ export default function HomePage() {
           <p className="text-[var(--color-crimson-400)] text-sm tracking-[0.3em] uppercase mb-4 font-display">
             Fandom Charities Presents
           </p>
-          <h1 className="font-display text-[2.25rem] sm:text-5xl md:text-7xl font-bold text-[var(--color-hellmouth-50)] mb-4 leading-tight">
-            HellmouthCon
-            <span className="block text-[var(--color-crimson-500)]">2026</span>
+          <h1 className="mb-6">
+            <img
+              src="/2027-hellmouth-image.png"
+              alt="HellmouthCon, June 12–13, 2027: illustrated Sunnydale High graduates in maroon caps and gowns"
+              className="mx-auto w-full max-w-[300px] h-auto rounded-lg"
+            />
           </h1>
           <p className="text-[var(--color-hellmouth-200)] text-lg mb-2">
             A Buffy the Vampire Slayer Fan Convention
           </p>
           <p className="text-[var(--color-moon-200)] mb-10">
-            June 13–14, 2026 &nbsp;·&nbsp; Torrance High School &nbsp;·&nbsp; Torrance, CA
+            June 12–13, 2027 &nbsp;·&nbsp; Torrance High School &nbsp;·&nbsp; Torrance, CA
           </p>
 
-          <CountdownTimer target="2026-06-13T10:00:00-07:00" />
+          <CountdownTimer target="2027-06-12T10:00:00-07:00" />
 
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://www.eventeny.com/events/2026-hellmouthcon-on-the-hellmouth-buffy-celebration-at-sunnydale-high-20508/"
+              href="https://www.eventeny.com/events/2027-hellmouthcon-on-the-hellmouth-buffy-celebration-at-sunnydale-high-33404/"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 bg-[var(--color-crimson-600)] hover:bg-[var(--color-crimson-500)] text-white rounded font-semibold transition-colors tracking-wide"

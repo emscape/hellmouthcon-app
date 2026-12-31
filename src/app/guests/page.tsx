@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { guests } from '@/data/guests';
 
 export const metadata: Metadata = {
-  title: 'Guests — HellmouthCon 2026',
-  description: 'Meet the guests of HellmouthCon 2026.',
+  title: 'Guests — HellmouthCon 2027',
+  description: 'Meet the guests of HellmouthCon 2027.',
 };
 
 const typeLabel: Record<string, string> = {
@@ -23,11 +23,11 @@ export default function GuestsPage() {
         Guests
       </h1>
       <p className="text-[var(--color-moon-200)] mb-10 text-sm">
-        2026 guest announcements coming soon. Check back for updates!
+        2027 guest announcements coming soon. Check back for updates!
       </p>
 
       <div className="mb-10 rounded-lg overflow-hidden border border-[var(--border)]">
-        <img src="/guests.png" alt="HellmouthCon 2026 guests" className="w-full h-auto" />
+        <img src="/guests.png" alt="HellmouthCon 2027 guests" className="w-full h-auto" />
       </div>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">

@@ -2,16 +2,19 @@ import type { Metadata } from 'next';
 import { Crown, MapPin, Car } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Info — HellmouthCon 2026',
-  description: 'Tickets, venue info, policies, and FAQ for HellmouthCon 2026.',
+  title: 'Info — HellmouthCon 2027',
+  description: 'Tickets, venue info, policies, and FAQ for HellmouthCon 2027.',
 };
 
 const tickets = [
-  { type: 'Weekend Pass', price: '$150 + fees', available: true },
-  { type: 'VIP Package', price: '$300 + fees', available: false, note: 'Sold Out' },
-  { type: 'Youth (11–17)', price: '$25 + fees', available: true },
-  { type: 'Child (0–10)', price: 'Free', available: true },
-  { type: 'Military / First Responder', price: 'Free', available: true },
+  { type: 'VIP Weekend Pass', price: '$295', available: false, note: 'Sold Out · limited to 85' },
+  { type: 'General Admission — Early Bird', price: '$140', available: false, note: 'Ended Oct 31, 2026' },
+  { type: "General Admission — Gurnenthar's Ascendance Special", price: '$150', available: true, note: 'Nov 1, 2026 – Feb 1, 2027' },
+  { type: 'General Admission — Pre-Con', price: '$170', available: true, note: 'Feb 2 – Jun 11, 2027' },
+  { type: 'General Admission — At the Door', price: '$200', available: true, note: 'Event weekend, if available' },
+  { type: 'Military Appreciation', price: '$70', available: true, note: 'Limited · advance verification required' },
+  { type: 'Youth (11–17)', price: '$30', available: true },
+  { type: 'Child (0–10)', price: 'Free', available: true, note: 'With a paid adult' },
 ];
 
 const faq = [
@@ -107,8 +110,11 @@ export default function InfoPage() {
               </div>
             ))}
           </div>
+          <p className="mt-3 text-xs text-[var(--color-moon-400)]">
+            Prices include fees and tax. Most paid tickets include a $5 charity contribution.
+          </p>
           <a
-            href="https://www.eventeny.com/events/2026-hellmouthcon-on-the-hellmouth-buffy-celebration-at-sunnydale-high-20508/"
+            href="https://www.eventeny.com/events/2027-hellmouthcon-on-the-hellmouth-buffy-celebration-at-sunnydale-high-33404/"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-4 inline-block px-6 py-2.5 bg-[var(--color-crimson-600)] hover:bg-[var(--color-crimson-500)] text-white rounded text-sm font-semibold transition-colors"

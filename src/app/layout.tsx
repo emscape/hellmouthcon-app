@@ -18,15 +18,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'HellmouthCon 2026',
+  title: 'HellmouthCon 2027',
   description:
-    'HellmouthCon 2026 — A Buffy the Vampire Slayer fan convention at Torrance High School, June 13–14 2026.',
+    'HellmouthCon 2027 — A Buffy the Vampire Slayer fan convention at Torrance High School, June 12–13, 2027.',
   icons: { icon: '/favicon.svg' },
   openGraph: {
-    title: 'HellmouthCon 2026',
+    title: 'HellmouthCon 2027',
     description:
-      'A Buffy the Vampire Slayer fan convention at Sunnydale High, June 13–14 2026.',
-    siteName: 'HellmouthCon 2026',
+      'A Buffy the Vampire Slayer fan convention at Sunnydale High, June 12–13, 2027.',
+    siteName: 'HellmouthCon 2027',
   },
 };
 
