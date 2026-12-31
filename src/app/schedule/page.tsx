@@ -5,7 +5,7 @@ import ScheduleView from '@/components/schedule/ScheduleView';
 
 export const metadata: Metadata = {
   title: 'Schedule — HellmouthCon 2027',
-  description: 'Full programming schedule for HellmouthCon 2027.',
+  description: 'The HellmouthCon 2027 schedule is not yet announced. The previous (2025) schedule is shown for reference.',
 };
 
 export default function SchedulePage() {
